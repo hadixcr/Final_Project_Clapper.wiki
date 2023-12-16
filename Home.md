@@ -28,4 +28,4 @@ This project uses the microphone input capabilities of the Altera DE2-115 FPGA t
 
 # Citations: 
 * FFTVisualisator to receive audio input and produce red LED output - https://github.com/Goshik92/FFTVisualizer
-*Youtube video of clapping to test counting, sound analysis, and sound input capabilities - https://www.youtube.com/watch?v=DRgpNN9MPVU&ab_channel=SoundeffectsforYOU
+* Youtube video of clapping to test counting, sound analysis, and sound input capabilities - https://www.youtube.com/watch?v=DRgpNN9MPVU&ab_channel=SoundeffectsforYOU
