@@ -12,10 +12,7 @@ We created this module in a similar manner to a seven segment module. We had a c
 
 # Results:
 The results of our project were unfortunately a bit inconsistent. When we demonstrated the project in-person, it worked well, but when we went to record a video for this page at a later time, it was not working the same. The less functional demonstration was recorded and is shown below. Getting any output at all was an achievement as there was a lot of trial and error, with hours of testing leading to discarded code and ideas.
-[![ECE 287 Final Demonstration](https://img.youtube.com/vi/p4GI2RG7Vv0/hqdefault.jpg)](https://www.youtube.com/embed/p4GI2RG7Vv0)
-
-[<img src="https://img.youtube.com/vi/p4GI2RG7Vv0/hqdefault.jpg" width="600" height="300"
-/>](https://www.youtube.com/embed/p4GI2RG7Vv0)
+[ECE 287 Final Demonstration](https://youtu.be/p4Gl2RG7Vv0)
 
 # Stages of Design
 As we worked on our project, we went through many different iterations of designs and ideas. Initially, we intended to implement our own microphone input, but that proved to be very challenging, with hours of research leading to not much progress. Once we found a skeleton to implement our microphone, with an added bonus of a sound display, we attempted to save our audio to a memory, create a way to record audio into the memory, and then use sound analysis. This also led to many scrapped files and designs as we realized we did not have the time to implement everything we wanted as we started our design over again and again. 
