@@ -27,6 +27,5 @@ Secondly, it could be beneficial to create a memory to store the audio in order 
 This project uses the microphone input capabilities of the Altera DE2-115 FPGA to take a sound input and analyzes it. The analysis determines if the sound going into the FPGA is a clap, counts the clap into an internal counter, and uses the built-in green LEDs to display the number of claps in the audio input.
 
 # Citations: 
-FFTVisualisator to receive audio input and produce red LED output - https://github.com/Goshik92/FFTVisualizer
-
-Youtube video of clapping to test counting, sound analysis, and sound input capabilities - https://www.youtube.com/watch?v=DRgpNN9MPVU&ab_channel=SoundeffectsforYOU
+* FFTVisualisator to receive audio input and produce red LED output - https://github.com/Goshik92/FFTVisualizer
+*Youtube video of clapping to test counting, sound analysis, and sound input capabilities - https://www.youtube.com/watch?v=DRgpNN9MPVU&ab_channel=SoundeffectsforYOU
