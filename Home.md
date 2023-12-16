@@ -13,6 +13,8 @@ We created this module in a similar manner to a seven segment module. We had a c
 # Results:
 The results of our project were unfortunately a bit inconsistent. When we demonstrated the project in-person, it worked well, but when we went to record a video for this page at a later time, it was not working the same. The less functional demonstration was recorded and is shown below. 
 
+
+
 # Improvements
 There were various aspects of this project that could be improved in the future. The most obvious issue that needs to be solves is that we need to determine the cause of the issue with displaying the correct number of green lights to the FPGA. It is possible that this is an issue with the way we determine when the final red LED is on and increment the counter. Secondly, it could be beneficial to create a memory to store the audio in order to allow us to be capable of making more adjustments to it and making the project more complex. 
 
